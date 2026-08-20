@@ -1,0 +1,7 @@
+# Artefatos de build
+bin/
+*.jar
+*.class
+
+# Rascunhos
+oque_txt

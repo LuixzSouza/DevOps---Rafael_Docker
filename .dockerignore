@@ -1,0 +1,5 @@
+src/
+bin/
+*.pdf
+*.md
+Manifest.txt
